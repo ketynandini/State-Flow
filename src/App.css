@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  min-height: 100vh;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #e67e22, #e74c3c);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+.app-header h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+.app-header p {
+  opacity: 0.85;
+  font-size: 14px;
+}
+
+.info-banner {
+  background: #fff3cd;
+  border-bottom: 2px solid #ffc107;
+  padding: 12px 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #856404;
+  line-height: 1.6;
+}
+
+.app-main {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px 40px;
+}

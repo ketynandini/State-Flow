@@ -1,0 +1,73 @@
+.parent-card {
+  background: white;
+  border: 2px solid #e67e22;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.parent-card h2 {
+  color: #e67e22;
+  margin-bottom: 5px;
+}
+
+.parent-subtitle {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.state-box {
+  background: #fef5e7;
+  border: 1px solid #e67e22;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.state-title {
+  font-weight: bold;
+  color: #e67e22;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.state-items {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.state-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.state-item code {
+  background: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  color: #e67e22;
+  border: 1px solid #fde8c8;
+}
+
+.clear-btn {
+  padding: 7px 16px;
+  background: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.clear-btn:hover {
+  background: #d35400;
+}
